@@ -42,8 +42,8 @@ def main():
 
         screen.fill("black")
 
-        for player in drawable:
-            player.draw(screen)
+        for obj in drawable:
+            obj.draw(screen)
     
         pygame.display.flip()
         
